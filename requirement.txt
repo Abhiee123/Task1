@@ -1,0 +1,6 @@
+Fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+pymysql
+cryptography
