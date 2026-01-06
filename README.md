@@ -1,4 +1,4 @@
-![alt text](image-2.png)
+![alt text](image.png)
 #  Pet Store API Flow
 
 This document outlines the step-by-step lifecycle of a request in the Pet Store application, from initialization to the final response.
